@@ -486,7 +486,7 @@ body.print .funnel i{width:var(--w)}
     <button id="toc" type="button" title="Contents" aria-label="Contents"><span class="ico">☰</span><span class="label">Contents</span></button>
     <button id="zoom" type="button" title="Zoom" aria-label="Zoom the page"><span class="ico">🔍</span><span class="label">Zoom</span></button>
     <button id="fs" type="button" title="Full screen (F)" aria-label="Full screen" aria-pressed="false" hidden><span class="ico">⛶</span><span class="label">Full screen</span></button>
-    <button id="theme" type="button" title="Light or dark pages" aria-label="Switch light or dark pages"><span class="ico">◐</span></button>
+    <button id="lang" type="button" title="Read in Bahasa Melayu" aria-label="Tukar ke Bahasa Melayu"><span class="ico" style="font-size:12.5px;letter-spacing:.04em"><b style="color:var(--gold)">EN</b> | BM</span></button>
     <button id="snd" class="snd" type="button" title="Page sound" aria-label="Page-turn sound" aria-pressed="true"><span class="ico">🔊</span></button>
   </nav>
 </div>
@@ -513,7 +513,7 @@ body.print .funnel i{width:var(--w)}
   const root = document.documentElement;
 
   // theme: follows the device unless the reader picks one
-  try { const t = localStorage.getItem('dpms-theme'); if (t) root.dataset.theme = t; else root.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; } catch (e) {}
+  root.dataset.theme = 'light';
   if (PRINT) root.dataset.theme = 'light';
 
   // QR codes
@@ -543,7 +543,7 @@ body.print .funnel i{width:var(--w)}
   }
   if (fsOk) { fsBtn.hidden = false; fsBtn.addEventListener('click', fsToggle); document.addEventListener('fullscreenchange', fsSync); document.addEventListener('webkitfullscreenchange', fsSync); }
 
-  document.getElementById('theme').addEventListener('click', () => { root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark'; try { localStorage.setItem('dpms-theme', root.dataset.theme); } catch (e) {} });
+  document.getElementById('lang').addEventListener('click', () => { location.href = 'ms/#p' + (pf.getCurrentPageIndex() + 1); });
 
   // page-turn sound, synthesised (no audio file)
   let soundOn = true, ctx = null;

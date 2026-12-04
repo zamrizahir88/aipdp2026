@@ -1,4 +1,4 @@
-# AIPDP UniMAP 2026 · E-book FKTEN
+# AIPDP UniMAP 2026 · FKTEN e-books
 
 Online e-books for the Anugerah Inovasi Pengajaran dan Pembelajaran (AIPDP) UniMAP 2026, Faculty of Electronic Engineering & Technology (FKTEN), Universiti Malaysia Perlis.
 
@@ -6,9 +6,9 @@ Live site: https://zamrizahir88.github.io/aipdp2026/
 
 | Folder | E-book | Category |
 |---|---|---|
-| `design-project/` | DPMS: Ekosistem e-Pentaksiran Berterusan untuk Projek Rekabentuk (NMK31704) | Pentaksiran Alternatif |
+| `design-project/` | DPMS: Transforming the management and authentic assessment of the Design Project (NMK31704). English, with a Bahasa Melayu edition in `design-project/ms/` | Pentaksiran Alternatif |
 | `instrumentation/` | TRACE: A Transformative Digital Learning Ecosystem for Instrumentation (NMK42003) | Pengajaran Transformatif |
 
 Each e-book is a static flipbook (HTML, no build step). Open `index.html` in a browser or visit the live site.
 
-Privacy: student names and matric numbers in the system screenshots are aliases (TRACE screenshots marked "Sample" use made-up students). Personal identification details of the team leader are only in the submission PDF, which is not stored here.
+Privacy: system screenshots use sample accounts (TRACE screenshots marked "Sample" use made-up students). Personal identification details (IC and phone numbers) are only in the submission PDF, which is not stored here.
