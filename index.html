@@ -32,6 +32,10 @@ a.card:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
 .meta{margin-top:auto;padding-top:10px;display:flex;gap:8px;flex-wrap:wrap}
 .meta span{font:600 12px var(--body);background:#eef2f9;color:var(--navy);padding:4px 10px;border-radius:999px}
 .open{font:700 14px var(--body);color:var(--teal)}
+.card.has2{position:relative}.card.has2:hover{transform:translateY(-4px);box-shadow:0 30px 60px -24px rgba(0,0,0,.8)}
+.links{display:flex;justify-content:space-between;align-items:center;gap:10px}.open.stretch{text-decoration:none}.open.stretch::after{content:"";position:absolute;inset:0;border-radius:14px}
+.open.stretch:focus-visible::after{outline:3px solid var(--gold);outline-offset:4px}
+.vid{position:relative;z-index:2;font:700 13px var(--body);color:var(--navy);background:var(--gold);padding:5px 12px;border-radius:999px;text-decoration:none}.vid:hover{filter:brightness(1.08)}
 .soon .cover{background:linear-gradient(135deg,#2b4c9b,#0b2a6f)}
 .soon .open{color:#8a96b2}
 footer{color:#8fa0c8;font-size:13px;line-height:1.6;border-top:1px solid rgba(255,255,255,.12);padding-top:18px}
@@ -46,15 +50,15 @@ footer{color:#8fa0c8;font-size:13px;line-height:1.6;border-top:1px solid rgba(25
     <p class="lede">Faculty of Electronic Engineering &amp; Technology (FKTEN), Universiti Malaysia Perlis. Choose an e-book to open its interactive flipbook.</p>
   </header>
   <section class="grid" aria-label="E-book list">
-    <a class="card" href="design-project/">
+    <div class="card has2">
       <div class="cover" style="background-image:url(assets/dpms_card.jpg)"><span class="tag">Pentaksiran Alternatif</span><h2>DPMS</h2></div>
       <div class="body">
         <h3>Transforming the management and authentic assessment of the Design Project</h3>
         <p>NMK31704 Design Project: automatic student grouping, a weekly logbook and Gantt plan, peer review and multi-evaluator e-rubrics.</p>
         <div class="meta"><span>126 pages</span><span>182 students</span><span>RM0 licence cost</span><span>EN · BM</span></div>
-        <span class="open">Open e-book →</span>
+        <div class="links"><a class="open stretch" href="design-project/">Open e-book →</a><a class="vid" href="https://youtu.be/ToSsvMAhfCY" target="_blank" rel="noopener">▶ Watch the video</a></div>
       </div>
-    </a>
+    </div>
     <a class="card" href="instrumentation/">
       <div class="cover" style="background-image:url(assets/trace_card.jpg)"><span class="tag">Pengajaran Transformatif</span><h2>TRACE</h2></div>
       <div class="body">
